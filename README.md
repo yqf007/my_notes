@@ -2,4 +2,4 @@
 
 ## LPDDR5
 
-- [CBT](topics/lpddr5/cbt.md)
+- [CBT](lpddr5/cbt.md)

@@ -25,4 +25,4 @@ CBT Mode1, 进入和退出流程:
    	6. 退出CBT mode: 将DQ[7]拉低，等待指定时间后将MR16 OP[5:4] 清0，SDRAM会自动将FSP切回MR16 OP[3:2]指定的档位    
 	
 CBT Mode1 ：是让SDRAM 采集CA training pattern 然后再通过DQ[6:0]发回给Host
-             这个过程Host可以不断调节自己的参数，找个一组margin最大的值，相对于controller对自己的phy今天train
+             这个过程Host可以不断调节自己的参数，找个一组margin最大的值，算是controller对自己的phy进行train

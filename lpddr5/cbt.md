@@ -9,6 +9,8 @@ LPDDR5支持2个CBT Mode:
 - Mode2:相比mode1 可以通过DQ/DMI 在CBT过程中动态修改SDRAM的VREFF(CA)
 
 CBT Mode1相关:  
+| 字段 | 位范围 | 说明 |
+|---|---:|---|
 &emsp;&emsp;|**MR13 OP[6]**|CBT Mode 是选择哪一种CBT 交互协议(mode1,还是mode2)|  
 &emsp;&emsp;|**MR16 OP[5:4]**| CBT 字段是选择当前CBT使用哪一组FSP档位的参数对Command Bus进行Training| 
 &emsp;&emsp;|**MR16 OP[3:2]**| FSP-OP 字段是非训练模式时，选择的FSP参数档位（从CBT退出后，实际的FSP会变为MR16 OP[3:2]表示的档位）| 

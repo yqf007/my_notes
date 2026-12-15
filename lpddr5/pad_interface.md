@@ -1,5 +1,5 @@
 
- **CK_t, CK_c:** <br>  &emsp Command clock，是一对差分时钟，只用于CA[6:0] 的采样
+ **CK_t, CK_c:** <br>  &emsp; Command clock，是一对差分时钟，只用于CA[6:0] 的采样
  
  **CS:** <br>  片选，指定那个芯片接收和响应命令，单边沿采样（CK_t的上升沿，也即CK_c的下降沿）
  

@@ -1,4 +1,4 @@
-<img width="1876" height="1027" alt="image" src="https://github.com/user-attachments/assets/222d8e43-8b56-4e34-856a-563e69493690" />
+<img width="1876" height="1027" alt="image" src="https://github.com/yqf007/note_picture/blob/main/ddr/lpddr5_init_flow.png" />
 
 Command 时序图上的 **DES**表示Deselect的意思，没被选中，对应就是CS是拉低状态，DRAM不去解析Command总线；
                                   **NOP** 表示发送了一个NOP命令，对应CS拉高，但是并不让DRAM做什么事务的场景

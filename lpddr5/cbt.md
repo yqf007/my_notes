@@ -22,8 +22,7 @@ CBT Mode1, 进入和退出流程:
     4. 等待tCAENT之后，SDRAM就可以接收CA总线（只用CA[6:0]）上的CA training pattern 了（即，Host发送training pattern)  
    	5. SDRAM把收到的CA Training Pattern进行采用并通过DQ总线(只用DQ[6:0)再输出给Host
 											 (由Host通过采集DQ上的数据判断SDRAM是否正常接收数据)
-   	6. 退出CBT mode: 将DQ[7]拉低，等待指定时间后将MR16 OP[5:4] 清0，SDRAM会自动将FSP切回MR16 OP[3:2]指定的档位  
-
-
+   	6. 退出CBT mode: 将DQ[7]拉低，等待指定时间后将MR16 OP[5:4] 清0，SDRAM会自动将FSP切回MR16 OP[3:2]指定的档位    
+	
 CBT Mode1 ：是让SDRAM 采集CA training pattern 然后再通过DQ[6:0]发回给Host
              这个过程Host可以不断调节自己的参数，找个一组margin最大的值，相对于controller对自己的phy今天train

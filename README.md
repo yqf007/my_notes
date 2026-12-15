@@ -4,3 +4,4 @@
 
 - [CBT](lpddr5/cbt.md)
 - [pad_interface](lpddr5/pad_interface.md)
+- [initial_flow](lpddr5/initial_flow.md)

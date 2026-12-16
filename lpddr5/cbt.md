@@ -31,16 +31,15 @@
 1. MR13 OP[6] 写1，选择CBT Mode2
 2. MR16 OP[5:4] 选择某个FSP
 3. DQ[7] 拉高：SDRAM用WCK采集到DQ[7]拉高后，将FSP切换到 第 2) 步MR16 OP[5:4]设置的档位，正式进入CBT Mode
-   
-   &emsp;&emsp;进入CBT Mode2后，DMI[0]用来表示DQ[6:0]的传输方向:
+&emsp;&emsp;Host发给SDRAM的VREF(CA)档位通过DQ[6:0]发送,并把DMI[0]拉高,SDRAM通过WCK采样到DMI[0]拉高后，采样DQ[6:0]，并更新电路的VREF(CA)   
+&emsp;&emsp;进入CBT Mode2后，DMI[0]用来表示DQ[6:0]的传输方向:
    
 | DMI[0]电平 | DQ[6:0]方向 |
 |---:|:---|
 DMI[0]拉高 | DQ[6:0]用于host给SDRAM发数据
 DMI[0]拉低 | DQ[6:0]SDRAM给Host发数据  
 
-
-   &emsp;&emsp;Host发给SDRAM的VREF(CA)档位通过DQ[6:0]发送,并把DMI[0]拉高,SDRAM通过WCK采样到DMI[0]拉高后，采样DQ[6:0]，并更新电路的VREF(CA)  
+    
 4. Host把DMI[0]拉低，并开始通过CA[6:0]发送CA Training pattern,SDRAM通过DQ[6:0]把收到的pattern打回给Host，Host判断当前CA时序是否正常  
 5. Host通过把DQ[7]拉低让SDRAM退出CBT,等待指定时间后将MR16 OP[5:4] 清0，SDRAM会自动将FSP切回MR16 OP[3:2]指定的档位
 

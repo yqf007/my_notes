@@ -6,4 +6,4 @@
 
 
 > 1.上电默认FSP-OP 值为FSP-OP[0] ,即，默认值是0，上电默认的参数只用于低速场景  
-> 2. 必须先通过FSP-WR字段的配置，开启FSP-OP其他档位（FSP-OP[1],FSP-OP[2]]）的读写使能，才能在train阶段配置FSP-OP
+> 2. 必须先通过FSP-WR字段(MR16 OP[1:0])配置，开启FSP-OP其他档位（FSP-OP[1],FSP-OP[2]]）的读写使能，才能在train阶段配置FSP-OP

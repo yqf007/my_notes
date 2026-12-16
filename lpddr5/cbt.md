@@ -38,7 +38,7 @@
 | DMI[0]电平 | DQ[6:0]方向 |
 |---:|:---|
 DMI[0]拉高 | DQ[6:0]用于host给SDRAM发数据
-DMI[0]拉低 | DQ[6:0]SDRAM给Host发数据  
+DMI[0]拉低 | DQ[6:0]用于SDRAM给Host发数据  
 
     
 4. Host把DMI[0]拉低，通过CA[6:0]发CA Training pattern,SDRAM把收到的pattern打回给Host,用于Host做判断

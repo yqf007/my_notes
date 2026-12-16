@@ -40,8 +40,8 @@ DMI[0]拉高 | DQ[6:0]用于host给SDRAM发数据
 DMI[0]拉低 | DQ[6:0]SDRAM给Host发数据  
 
 
-   Host发给SDRAM的VREF(CA)档位通过DQ[6:0]发送,并把DMI[0]拉高,SDRAM通过WCK采样
-   到DMI[0]拉高后，采样DQ[6:0]，并更新电路的VREF(CA),
+   &emsp;&emsp;Host发给SDRAM的VREF(CA)档位通过DQ[6:0]发送,并把DMI[0]拉高,SDRAM通过WCK采样到DMI[0]拉高后，采样DQ[6:0]，并更新电路的VREF(CA)  
+   
 
 
    

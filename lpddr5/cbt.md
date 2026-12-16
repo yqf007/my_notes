@@ -28,9 +28,9 @@
              这个过程Host可以不断调节自己的参数，找个一组margin最大的值，算是controller对自己的phy进行train  
 
 ## **CBT Mode2, 进入和退出流程:**  
--1. MR13 OP[6] 写1，选择CBT Mode2
--2. MR16 OP[5:4] 选择某个FSP
--3. DQ[7] 拉高：SDRAM用WCK采集到DQ[7]拉高后，将FSP切换到 第 2) 步MR16 OP[5:4]设置的档位，正式进入CBT Mode
+- 1. MR13 OP[6] 写1，选择CBT Mode2
+- 2. MR16 OP[5:4] 选择某个FSP
+- 3. DQ[7] 拉高：SDRAM用WCK采集到DQ[7]拉高后，将FSP切换到 第 2) 步MR16 OP[5:4]设置的档位，正式进入CBT Mode
    
    &emsp;&emsp;进入CBT Mode2后，DMI[0]用来表示DQ[6:0]的传输方向:
    

@@ -15,7 +15,7 @@
 |&emsp;&emsp;**MR16 OP[5:4]**| CBT 字段是选择当前CBT使用哪一组FSP档位的参数对Command Bus进行Training 
 |&emsp;&emsp;**MR16 OP[3:2]**| FSP-OP 字段是非训练模式时，选择的FSP参数档位（从CBT退出后，实际的FSP会变为MR16 OP[3:2]表示的档位）
 
-##**CBT Mode1, 进入和退出流程:**  
+## **CBT Mode1, 进入和退出流程:**  
 	1. MR13 OP[6] 写0，选择CBT Mode1 (只是选了CBT 用Mode1, 还没进入CBT Mode)  
 	2. MR16 OP[5:4] 选择某个FSP（选择在某个FSP下进行CBT），DQ[7]信号线要一直拉低  
 	3. DQ[7] 拉高：SDRAM用WCK采集到DQ[7]拉高后，将FSP切换到 第 2) 步MR16 OP[5:4]设置的档位，正式进入CBT Mode  
@@ -27,4 +27,18 @@
 **CBT Mode1:** 是让SDRAM 采集CA training pattern 然后再通过DQ[6:0]发回给Host
              这个过程Host可以不断调节自己的参数，找个一组margin最大的值，算是controller对自己的phy进行train  
 
-##**CBT Mode2, 进入和退出流程:**  
+## **CBT Mode2, 进入和退出流程:**  
+1. MR13 OP[6] 写1，选择CBT Mode2
+2. MR16 OP[5:4] 选择某个FSP
+3. DQ[7] 拉高：SDRAM用WCK采集到DQ[7]拉高后，将FSP切换到 第 2) 步MR16 OP[5:4]设置的档位，正式进入CBT Mode
+   &emsp;&emsp;进入CBT Mode2后，DMI[0]用来表示DQ[6:0]的传输方向：  
+|DMI[0]电平|DQ[6:0]方向|
+|---:|:---|
+DMI[0]拉高|DQ[6:0]用于host给SDRAM发数据
+DMI[0]拉低|DQ[6:0]SDRAM给Host发数据
+
+   Host发给SDRAM的VREF(CA)档位通过DQ[6:0]发送,并把DMI[0]拉高,SDRAM通过WCK采样
+   到DMI[0]拉高后，采样DQ[6:0]，并更新电路的VREF(CA),
+
+
+   

@@ -31,6 +31,7 @@
 1. MR13 OP[6] 写1，选择CBT Mode2
 2. MR16 OP[5:4] 选择某个FSP
 3. DQ[7] 拉高：SDRAM用WCK采集到DQ[7]拉高后，将FSP切换到 第 2) 步MR16 OP[5:4]设置的档位，正式进入CBT Mode
+   
 &emsp;&emsp;Host发给SDRAM的VREF(CA)档位通过DQ[6:0]发送,并把DMI[0]拉高,SDRAM通过WCK采样到DMI[0]拉高后，采样DQ[6:0]，并更新电路的VREF(CA)   
 &emsp;&emsp;进入CBT Mode2后，DMI[0]用来表示DQ[6:0]的传输方向:
    

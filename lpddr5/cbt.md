@@ -40,7 +40,7 @@ DMI[0]拉高 | DQ[6:0]用于host给SDRAM发数据
 DMI[0]拉低 | DQ[6:0]SDRAM给Host发数据  
 
     
-4. Host把DMI[0]拉低，并开始通过CA[6:0]发送CA Training pattern,SDRAM通过DQ[6:0]把收到的pattern打回给Host，Host判断当前CA时序是否正常  
+4. Host把DMI[0]拉低，通过CA[6:0]发CA Training pattern,SDRAM把收到的pattern打回给Host，Host判断当前SDRAM CA总线数据是否能正常接收 
 5. Host通过把DQ[7]拉低让SDRAM退出CBT,等待指定时间后将MR16 OP[5:4] 清0，SDRAM会自动将FSP切回MR16 OP[3:2]指定的档位
 
 

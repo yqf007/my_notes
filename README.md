@@ -11,3 +11,5 @@
 ## JTAG
 
 - [pad_interface](jtag/pad_interface.md)
+- [tap_state](jtag/tap_state.md)
+- [pad_interface](jtag/jtag_菊花链.md)

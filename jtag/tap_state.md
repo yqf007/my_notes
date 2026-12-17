@@ -1,4 +1,4 @@
-<img src="https://github.com/yqf007/note_picture/blob/main/jtag/jtag_tap_state.png" width="500" height="300" alt="jtag_tap_state">
+<img src="https://github.com/yqf007/note_picture/blob/main/jtag/jtag_tap_state.png" width="250" height="200" alt="jtag_tap_state">
 TAP Controller负责控制内部JTAG相关电路, 按状态机通过IR,DR通道，操作内部寄存器
 	IR通道操作的就是IR寄存器
 	DR通道操作的具体是哪个数据寄存器（有一堆不同用途的数据寄存器）依据的是IR的值 所以都是先操作IR，再操作DR

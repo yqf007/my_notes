@@ -7,7 +7,7 @@
 - [initial_flow](lpddr5/initial_flow.md)
 - [ZQ_Calibration](lpddr5/ZQ_Calibration.md)
 - [FSP_DVFQ_](lpddr5/FSP_DVFQ_.md)
-- [WCK2CK_Leveling_Sync](WCK2CK_Leveling_Sync.md)
+- [WCK2CK_Leveling_Sync](lpddr5/WCK2CK_Leveling_Sync.md)
 
 ## JTAG
 

@@ -15,7 +15,7 @@
 
 # DVFSC
 **Dynamic Voltage and Frequency Scaling Core**
-&emsp;动态调节VDD2(给SDRAM Core供电，选择使用VDD2H 1.05v还是VDD2L 0.9v)
+&emsp;动态调节VDD2，Core供电使用VDD2L（非低功耗模式使用VDDH 1.05供电） 0.9v ，降低功耗
 
 # Enhanced DVFSC
-&emsp;动态调节VDD2
+&emsp;相对DVFSC，允许更高工作频率

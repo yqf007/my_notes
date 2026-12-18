@@ -16,4 +16,11 @@
 
 **ZQ:** <br>&emsp;&emsp; 串一个参考电阻，用于内部电路校准
 
-**RESET_n:** <br>&emsp;&emsp; 异步硬件复位信号，低电平有效
+**RESET_n:** <br>&emsp;&emsp; 异步硬件复位信号，低电平有效  
+
+**VDDQ:** <br>&emsp;&emsp; I/O供电,影响Pad接口信号的摆幅，0.5v,DVFSQ功能时可降低为0.3v  
+**VDD1:** <br>&emsp;&emsp; 内部高压电路供电，1.8v  
+**VDD2H:** <br>&emsp;&emsp;高速模式下的core电源，1.05v  
+**VDD2L:** <br>&emsp;&emsp; 低速，低功耗模式电源（DVFSC/Enhanced DVFSC 功能用的电源）0.9v  
+
+

@@ -10,5 +10,12 @@
 > 2. 必须先通过FSP-WR字段(MR16 OP[1:0])配置，开启FSP-OP其他档位（FSP-OP[1],FSP-OP[2]]）的读写使能，才能在train阶段配置FSP-OP
 
 # DVFSQ 
-**Dynamic Voltage and Frequency Scaling for VDDQ:**  
-&emsp;动态调节（低速率调低电压，高速率调高电压）VDDQ(给I/O供电，0.5v)的电压，降低I/O功耗
+**Dynamic Voltage and Frequency Scaling VDDQ:**  
+&emsp;动态调节（低速率调低电压，高速率调高电压）VDDQ(给I/O供电，可以选择0.5/0.3v)的电压，降低I/O功耗
+
+# DVFSC
+**Dynamic Voltage and Frequency Scaling Core**
+&emsp;动态调节VDD2(给SDRAM Core供电，选择使用VDD2H 1.05v还是VDD2L 0.9v)
+
+# Enhanced DVFSC
+&emsp;动态调节VDD2

@@ -17,3 +17,6 @@
 - [tap_state](jtag/tap_state.md)
 - [jtag_菊花链](jtag/jtag_菊花链.md)
 - [jtag_reg](jtag/jtag内部寄存器.md)
+
+## pcie6
+- [ltssm](pcie6/ltssm.md)

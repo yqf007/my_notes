@@ -7,12 +7,15 @@ Host要配置SDRAM进入WCK2CK Leveling mode：
 &emsp;MR18-OP[6]写1 进入, 写0 则退出WCK2CK Leveling mode
 
 # WCK2CK Sync  （spec7.2.1）
+**CK域和WCK域之间要同步工作：**  
+&emsp;&emsp;比如CK域解析出READ命令，WCK域就要输出数据, 如果没能同步，会导致数据输出的实际靠前/靠后  
+（在SDRAM内部,WCK会被分频，用于数据处理相关电路模块(**WCK域**)，**CK域**电路模块负责命令解析)    
+
 Host 让SDRAM内部做一次WCK和CK的同步，场景一般为：  
 - WCK2CK Leveling之后
 - WCK频率更改
 - WCK停止后重新toggle
 - CK:WCK 比例改变  
-在SDRAM内部,WCK会被分频，用于数据处理相关电路模块(WCK域)，CK域电路模块负责命令解析
-CK域和WCK域之间要同步工作：
-&emsp;&emsp;比如CK域解析出READ命令，WCK域就要输出数据, 如果没能同步，会导致数据输出的实际靠前/靠后
+
+
 

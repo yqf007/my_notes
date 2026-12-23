@@ -8,6 +8,8 @@
 - [ZQ_Calibration](lpddr5/ZQ_Calibration.md)
 - [FSP_DVFSQ_DVFSC](lpddr5/FSP_DVFSQ_DVFSC.md)
 - [WCK2CK_Leveling_Sync](lpddr5/WCK2CK_Leveling_Sync.md)
+- [dca_related](lpddr5/dca_related.md)
+- [read_dq_cal](lpddr5/read_dq_cal.md)
 
 ## JTAG
 

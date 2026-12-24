@@ -2,8 +2,8 @@
 
 - [Hot-Reset](#Hot-Reset) 
 - [Recovery](#Recovery)
-  - [Recovery.RcvrCfg](#Recovery.RcvrCfg)  
-      - [Recovery.RcvrCfg->Configuration](#Recovery.RcvrCfg->Configuration)  
+  - [Recovery.RcvrCfg](##Recovery.RcvrCfg)  
+      - [Recovery.RcvrCfg->Configuration](###Recovery.RcvrCfg->Configuration)  
 
 # Hot Reset  
 清除链路所有协商信息，然后跳到**RX Detect**，目的是让PHY进行一次不掉电 的link级别的复位  
@@ -14,7 +14,7 @@
 **Non-Flit Mode：** 发**TS2**，link,lane numbers上最近一次离开Configuration状态时的值一样  
 **Flit Mode:** 发**TS2**,如果打算去**Configuration**下切位宽，则Link numbers设置为PAD，否则为实际值
 
-### Recovery.RcvrCfg -> Configuration（一般是为了切位宽）的条件
+### Recovery.RcvrCfg->Configuration（一般是为了切位宽）的条件
   1. 如果是**Non-Flit Mode：**, 收到连续8个TS1，其中Link,lane numbers和自己对应Lane发出去（TS2）的值不一样  
 且，下面两个条件满足一个:  
   &emsp;a).收到的TS1中， speed_change bit为0  

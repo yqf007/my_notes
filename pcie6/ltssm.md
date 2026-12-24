@@ -38,7 +38,7 @@
     3. 收到TS1 or TS2 后过了1msec
     4. 收到1个TS2后发够16个TS2
     5. 收到的TS1/TS2中，speed_change bit是0
-> 在.RcvrCfg子状态下收到TS1，说明对方已经跳到[Configuration](configuration)状态了
+> 在.RcvrCfg子状态下收到TS1，说明对方已经跳到[Configuration](#configuration)状态了
 
 <a id="configuration"></a>
 # Configuration

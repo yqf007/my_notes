@@ -42,6 +42,39 @@
 
 <a id="configuration"></a>
 # Configuration
+<img src="https://github.com/yqf007/note_picture/blob/main/pcie/ltssm_config.png" width="400" height="500">
+
+<a id="con-linkwidth-start"></a>
+## con.Linkwidth.Start
+**DSP：**  
+&emsp;发TS1, Lane numbers 是PAD， Link numbers是非PAD值  
+==> [con.Linkwidth.Accept](#con-linkwidth-accept)的条件：  
+1. 收到TS1 lane,link numbers都是PAD之后，  
+2. 收到2个连续TS1，Lane number是PAD，Link numbers和发出去的一样
+
+**USP：**  
+&emsp;发TS1, Lane numbers,Link numbers 都是PAD; 收到Link numbers为非PAD的TS1后，将自己发的TS1中Link numbers也设置为相同非PAD值  
+==> [con.Linkwidth.Accept](#con-linkwidth-accept)的条件:收到Link numbers非PAD值的TS1，且在当前状态待够1ms
+
+<a id="con-linkwidth-accept"></a>
+## con.Linkwidth.Accept
+**DSP:**
+&emsp;发TS1，同一个Link, Link numbers相同，Lane number按实际分配进行编号（从0开始），然后直接跳con.Lanenum.Wait
+> **DSP比USP要先进con.Lanenum.Wait**
+
+**USP:**
+&emsp;发TS1，Link numbers非PAD值，Lane numbers为PAD；根据收到的TS1，对自己发送的TS1中Lane numbers进行设置（与收到的TS1中值相同），然后跳con.Lanenum.Wait
+
+
+<a id="con-linkwidth-wait"></a>
+## con.Lanenum.Wait
+**DSP:** 发TS1和 **con.Linkwidth.Accept**状态下发的TS1一样（link number,lane number）
+> DSP从con.Linkwidth.Accept进con.Lanenum.Wait时，USP还在con.Linkwidth.Accept，所有也可能USP此时发的TS1，Lane numbers还是PAD
+=> con.Lanenum.Accept的条件：收到连续2个TS1，其中lane number 值和一开始进入此状态下的值不同
+  
+**USP:**
+
+
 
 <a id="polling"></a>
 # Polling

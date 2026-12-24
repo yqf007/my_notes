@@ -2,8 +2,8 @@
 
 - [Hot-Reset](#Hot-Reset) 
 - [Recovery](#Recovery)
-  - [Recovery.RcvrCfg](##Recovery.RcvrCfg)  
-      - [Recovery.RcvrCfg->Configuration](###Recovery.RcvrCfg->Configuration)  
+  - [Recovery.RcvrCfg](#Recovery.RcvrCfg)  
+      - [Recovery.RcvrCfg->Configuration](#Recovery.RcvrCfg->Configuration)  
 
 # Hot Reset  
 清除链路所有协商信息，然后跳到**RX Detect**，目的是让PHY进行一次不掉电 的link级别的复位  

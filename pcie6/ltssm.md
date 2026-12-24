@@ -3,7 +3,11 @@
 - [Hot Reset](#hot-reset) 
 - [Recovery](recovery)
   - [Recovery.RcvrCfg](#recovery-rcvrcfg)  
-      - [Recovery.RcvrCfg->Configuration](#recovery.rcvrcfg->configuration)  
+      - [Recovery.RcvrCfg->Configuration](#recovery.rcvrcfg->configuration)
+- [Configuration](#configuration)
+- [Polling](#polling)
+- [L0](#l0)
+
 <a id="hot-reset"></a>
 # Hot Reset  
 清除链路所有协商信息，然后跳到**RX Detect**，目的是让PHY进行一次不掉电 的link级别的复位  
@@ -35,5 +39,14 @@
     4. 收到1个TS2后发够16个TS2
     5. 收到的TS1/TS2中，speed_change bit是0
 > 在.RcvrCfg子状态下收到TS1，说明对方已经跳到Configuration状态了
+
+<a id="configuration"></a>
+# Configuration
+
+<a id="polling"></a>
+# Polling
+
+<a id="l0"></a>
+# L0
 
     

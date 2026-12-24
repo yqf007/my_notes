@@ -1,19 +1,23 @@
 <img src="https://github.com/yqf007/note_picture/blob/main/pcie/pcie6_ltssm.png" width="500" height="600" alt=“pcie6_ltssm”>
 
-- [Hot-Reset](#Hot-Reset) 
-- [Recovery](#Recovery)
-  - [Recovery.RcvrCfg](#Recovery.RcvrCfg)  
-      - [Recovery.RcvrCfg->Configuration](#Recovery.RcvrCfg->Configuration)  
-
+- [Hot Reset](#hot-reset) 
+- [Recovery](recovery)
+  - [Recovery.RcvrCfg](#recovery-rcvrcfg)  
+      - [Recovery.RcvrCfg->Configuration](#recovery.rcvrcfg->configuration)  
+<a id="hot-reset"></a>
 # Hot Reset  
 清除链路所有协商信息，然后跳到**RX Detect**，目的是让PHY进行一次不掉电 的link级别的复位  
 > 基本都是Downstream Port发起，通过TS1中的Hot Reset bit通知Upstream port
 
+<a id="recovery"></a>
 # Recovery
+
+<a id="recovery-rcvrcfg"></a>
 ## Recovery.RcvrCfg
 **Non-Flit Mode：** 发**TS2**，link,lane numbers上最近一次离开Configuration状态时的值一样  
 **Flit Mode:** 发**TS2**,如果打算去**Configuration**下切位宽，则Link numbers设置为PAD，否则为实际值
 
+<a id="recovery.rcvrcfg->configuration"></a>
 ### Recovery.RcvrCfg->Configuration（一般是为了切位宽）的条件
   1. 如果是**Non-Flit Mode：**, 收到连续8个TS1，其中Link,lane numbers和自己对应Lane发出去（TS2）的值不一样  
 且，下面两个条件满足一个:  

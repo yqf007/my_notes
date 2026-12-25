@@ -5,6 +5,9 @@
   - [Recovery.RcvrCfg](#recovery-rcvrcfg)  
       - [Recovery.RcvrCfg->Configuration](#recovery.rcvrcfg->configuration)
 - [Configuration](#configuration)
+  - [con.linkwidth.start](con-linkwidth-start)
+  - [con.linkwidth.accept](con-linkwidth-accept)
+  - [con.linkwidth.wait](con-linkwidth-wait) 
 - [Polling](#polling)
 - [L0](#l0)
 
@@ -70,9 +73,14 @@
 ## con.Lanenum.Wait
 **DSP:** 发TS1和 **con.Linkwidth.Accept**状态下发的TS1一样（link number,lane number）
 > DSP从con.Linkwidth.Accept进con.Lanenum.Wait时，USP还在con.Linkwidth.Accept，所有也可能USP此时发的TS1，Lane numbers还是PAD
-=> con.Lanenum.Accept的条件：收到连续2个TS1，其中lane number 值和一开始进入此状态下的值不同
+=> con.Lanenum.Accept的条件（满足其中一个）：
+1. 收到连续2个TS1，其中lane number 值和一开始进入此状态下的值不同
+2. all lane收到连续2个TS1，link number和lane number和发送出去的TS1中的值相同
   
-**USP:**
+**USP:** 继续发TS1，lane ,link number都是非PAD值
+=> con.Lanenum.Accept的条件（满足其中一个）：
+1. 收到连续2个TS1，其中lane number 值和一开始进入此状态下的值不同
+2. any lane 收到2个连续TS2
 
 
 

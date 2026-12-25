@@ -5,9 +5,9 @@
   - [Recovery.RcvrCfg](#recovery-rcvrcfg)  
       - [Recovery.RcvrCfg->Configuration](#recovery.rcvrcfg->configuration)
 - [Configuration](#configuration)
-  - [con.linkwidth.start](con-linkwidth-start)
-  - [con.linkwidth.accept](con-linkwidth-accept)
-  - [con.linkwidth.wait](con-linkwidth-wait) 
+  - [con.linkwidth.start](#con-linkwidth-start)
+  - [con.linkwidth.accept](#con-linkwidth-accept)
+  - [con.linkwidth.wait](#con-linkwidth-wait) 
 - [Polling](#polling)
 - [L0](#l0)
 
@@ -82,7 +82,13 @@
 1. 收到连续2个TS1，其中lane number 值和一开始进入此状态下的值不同
 2. any lane 收到2个连续TS2
 
+<a id="con-linkwidth-accept"></a>
+## con.lanenum.accept
+**DSP:** 继续发TS1，lane link number都是非PAD  
+=> con.complete的条件:all lane收到连续两个TS1，其中link, lane number都和发出去的TS1相同  
 
+**DSP:** 继续发TS1，lane link number都是非PAD  
+=> con.complete的条件:all lane收到连续两个TS2，lane,link number都和发出去的TS1中值相同
 
 <a id="polling"></a>
 # Polling

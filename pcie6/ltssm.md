@@ -90,6 +90,8 @@
 **DSP:** 继续发TS1，lane link number都是非PAD  
 => con.complete的条件:all lane收到连续两个TS2，lane,link number都和发出去的TS1中值相同
 
+> con.lanenum.accept下如果DSP/USP要**重新分配lane number**，则会再跳到con.Lanenum.Wait
+
 <a id="polling"></a>
 # Polling
 

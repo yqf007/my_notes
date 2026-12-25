@@ -10,6 +10,7 @@
   - [con.lanenumber.wait](#con-lanenumber-wait)
   - [con.lanenumber.accept](#con-lanenumber-accept)
   - [con.complete](#con-complete)
+  - [con.idle](#con-idle)
 - [Polling](#polling)
 - [L0](#l0)
 
@@ -98,6 +99,11 @@
 ## con.complete
 刚进入con.complete,port可以改变自己支持的最大速率,后续就不能改了  
 **DSP,USP** 都发TS2,收到对方的TS2后跳con.idle
+
+<a id="con-idle"></a>
+## con.idle  
+
+
 
 <a id="polling"></a>
 # Polling

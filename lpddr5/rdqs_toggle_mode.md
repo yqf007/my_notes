@@ -1,0 +1,1 @@
+让RDQS pin持续toggle,Host端调节Read方向上的timing

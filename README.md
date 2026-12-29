@@ -11,6 +11,7 @@
 - [dca_related](lpddr5/dca_related.md)
 - [read_dq_cal](lpddr5/read_dq_cal.md)
 - [wck_dq_training](lpddr5/wck_dq_training.md)
+- [rdqs_toggle_mode](lpddr5/rdqs_toggle_mode.md)
 
 ## JTAG
 

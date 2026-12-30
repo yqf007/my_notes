@@ -4,7 +4,7 @@
 - [pad_interface](lpddr5/pad_interface.md)
 - [initial_flow](lpddr5/initial_flow.md)
 - [FSP_DVFSQ_DVFSC](lpddr5/FSP_DVFSQ_DVFSC.md)
-- [Train_ZQ_Calibration](lpddr5/training/ZQ_Calibration.md)
+- [Train_ZQ_Calibration](lpddr5/training/ZQ_related.md)
 - [Train_CBT](lpddr5/training/cbt.md)
 - [Train_WCK2CK_Leveling_Sync](lpddr5/training/WCK2CK_Leveling_Sync.md)
 - [Train_dca_related](lpddr5/training/dca_related.md)

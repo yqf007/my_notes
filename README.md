@@ -11,7 +11,7 @@
 - [Train_read_dq_cal](lpddr5/training/read_dq_cal.md)
 - [Train_wck_dq_training](lpddr5/training/wck_dq_training.md)
 - [Train_rdqs_toggle_mode](lpddr5/training/rdqs_toggle_mode.md)
-- [Train_rdqs_toggle_mode](lpddr5/training/wck_rdqs_t_training.md)
+- [Train_rw-based wck-rdqs_t_training](lpddr5/training/wck_rdqs_t_training.md)
 
 ## JTAG
 
